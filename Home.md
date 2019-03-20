@@ -7,6 +7,7 @@ Professional practice in IT Project Wiki
 
 # Technologies used:
 MongoDB
+<br/>
 Express js
 React js
 Node js
