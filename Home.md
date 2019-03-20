@@ -1,6 +1,9 @@
 # Introduction:
 Professional practice in IT Project Wiki
 
+***
+
+
 
 # Technologies used:
 MongoDB
@@ -9,11 +12,19 @@ React js
 Node js
 Bootstrap
 
+
+***
+
+
 ## Node packages used:
 Validator - validate fields
 Concurrently - run client & server
 Redux
 React-Redux
+
+
+***
+
 
 # Build progression:
 Register/Login system
