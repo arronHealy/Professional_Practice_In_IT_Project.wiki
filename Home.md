@@ -22,8 +22,11 @@ Bootstrap
 
 ## Node packages used:
 Validator - validate fields
+<br/>
 Concurrently - run client & server
+<br/>
 Redux
+<br/>
 React-Redux
 
 
@@ -32,6 +35,7 @@ React-Redux
 
 # Build progression:
 Register/Login system
+<br/>
 User profile
 
 
