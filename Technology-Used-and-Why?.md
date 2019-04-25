@@ -89,4 +89,4 @@ https://nodejs.org/en/
 
 NodeJS is used in conjuction with ExpressJs to build backend API's for web applications.
 
-![alt-text](https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/01/13/13/metablogapi/0602.image003_36814903.png)
+![alt-text](https://miro.medium.com/max/700/1*X0yjvqfSbtopiKwuOiUAsw.png)
