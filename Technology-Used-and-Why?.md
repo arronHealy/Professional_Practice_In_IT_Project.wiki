@@ -76,3 +76,16 @@ Redux widely used in React applications today, alot of documentation available. 
 
 ![alt-text](https://www.nan-labs.com/wp-content/uploads/2018/03/redux-async-custom-infography.jpg)
 
+
+***
+
+## NodeJS
+
+Node.js is an open-source, cross-platform JavaScript run-time environment that executes JavaScript code outside of a browser. Node.js lets developers use JavaScript to write command line tools and for server-side scripting, running scripts server-side to produce dynamic web page content before the page is sent to the user's web browser.
+
+https://nodejs.org/en/
+
+## Why?
+
+NodeJS is used in conjuction with ExpressJs to build backend API's for web applications.
+
