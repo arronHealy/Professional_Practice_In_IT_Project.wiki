@@ -90,3 +90,23 @@ https://nodejs.org/en/
 NodeJS is used in conjuction with ExpressJs to build backend API's for web applications.
 
 ![alt-text](https://miro.medium.com/max/700/1*X0yjvqfSbtopiKwuOiUAsw.png)
+
+
+*** 
+
+## Bootstrap
+
+Bootstrap is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains CSS- and JavaScript-based design templates for typography, forms, buttons, navigation and other interface components. 
+
+Bootsrap was decided because it is simple and would take a lot of work off us so we could focus on react/redux.
+
+![alt-text](https://i.udemycdn.com/course/750x422/1252484_d864_3.jpg)
+
+
+***
+
+## Postman
+
+Postman is a powerful HTTP client for testing web services. Created by Abhinav Asthana, a programmer and designer based in Bangalore, India, Postman makes it easy to test, develop and document APIs by allowing users to quickly put together both simple and complex HTTP requests.
+
+![alt-text](https://i0.wp.com/www.softwaretestingmaterial.com/wp-content/uploads/2018/07/PostMan-HomePage.jpg?resize=1290%2C1110&ssl=1)
