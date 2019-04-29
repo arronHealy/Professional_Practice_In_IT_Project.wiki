@@ -2,7 +2,7 @@
 
 ## Project Progression:
 
-Over the course of this project we have progressively built up this application. Week by week we have built the project focusing on certain aspects of the application. The building of this project over the 12 - 13 week period can be broken down as follows:
+Over the course of this project we have progressively built up this application. Week by week we have built the project focusing on certain aspects of the application. The building of this project over the 10 week period can be broken down as follows:
 
 * Continual Learning of using React as a front-end library and Redux as an application state management tool
 
